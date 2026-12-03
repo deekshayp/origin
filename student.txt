@@ -1,3 +1,4 @@
 Student name: Deeksha
 Department: Computer Science
 Eligibility: Approved
+Skills:Python,Git
