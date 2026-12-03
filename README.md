@@ -1,2 +1,6 @@
-Placement Management System - Student Portal Module
+
+Placement Management System 
+- Student Portal Module
+- Company job profile
+
 
