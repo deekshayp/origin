@@ -1,1 +1,2 @@
-Placement Management System
+Placement Management System - Student Portal Module
+
